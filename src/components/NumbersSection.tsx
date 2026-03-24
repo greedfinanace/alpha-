@@ -33,7 +33,7 @@ export function NumbersSection() {
             Revenue influenced
           </div>
           <p className="text-hero-sub text-lg max-w-md mx-auto opacity-80">
-            Across thousands of high-growth companies using APEX to scale their
+            Across thousands of high-growth companies using Alpha Finance Solutions to scale their
             operations.
           </p>
         </div>

@@ -41,7 +41,7 @@ export function HeroSection() {
               <div className="w-7 h-7 rounded-lg bg-gradient-to-b from-secondary to-muted flex items-center justify-center">
                 <Crosshair className="w-4 h-4 text-foreground" />
               </div>
-              <span className="text-xl font-semibold tracking-tight">APEX</span>
+              <span className="text-xl font-semibold tracking-tight">Alpha Finance Solutions</span>
             </div>
 
             <div className="hidden md:flex items-center gap-6 text-sm font-medium text-foreground/80">

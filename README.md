@@ -1,3 +1,3 @@
-# Apex Revenue Platform
+# Alpha Finance Solutions
 
-Frontend for the Apex Revenue Platform.
+Frontend for Alpha Finance Solutions.

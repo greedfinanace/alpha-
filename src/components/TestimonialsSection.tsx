@@ -2,7 +2,7 @@ export function TestimonialsSection() {
   const testimonials = [
     {
       quote:
-        "APEX completely changed how we handle inbound. We're closing deals 3x faster and our reps actually enjoy using the platform.",
+        "Alpha Finance Solutions completely changed how we handle inbound. We're closing deals 3x faster and our reps actually enjoy using the platform.",
       initials: "CW",
       name: "Clara Whitfield",
       role: "VP Revenue, Meridian Health",

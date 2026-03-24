@@ -44,9 +44,9 @@ export function GlobalModals() {
       <Dialog open={activeModal === 'startFree'} onOpenChange={(open) => !open && closeModal()}>
         <DialogContent className="sm:max-w-md bg-background/95 backdrop-blur-xl border-white/10">
           <DialogHeader>
-            <DialogTitle className="text-2xl font-semibold tracking-tight">Get Started with APEX</DialogTitle>
-            <DialogDescription className="text-base mt-2 opacity-80">
-              APEX is currently in private beta. We're onboarding teams selectively to ensure a high-quality experience.
+            <DialogTitle className="text-xl sm:text-2xl font-semibold tracking-tight">Get Started with Alpha Finance Solutions</DialogTitle>
+            <DialogDescription className="text-muted-foreground/80 mt-2">
+              Alpha Finance Solutions is currently in private beta. We're onboarding teams selectively to ensure a high-quality experience.
             </DialogDescription>
           </DialogHeader>
           
@@ -217,7 +217,7 @@ export function GlobalModals() {
           <DialogHeader>
             <DialogTitle className="text-2xl font-semibold tracking-tight text-center">Coming Soon</DialogTitle>
             <DialogDescription className="text-base mt-2 opacity-80 text-center">
-              {comingSoonMessage || "Section coming soon. We're expanding APEX rapidly."}
+              {comingSoonMessage || "Section coming soon. We're expanding Alpha Finance Solutions rapidly."}
             </DialogDescription>
           </DialogHeader>
           <div className="mt-6 flex justify-center">

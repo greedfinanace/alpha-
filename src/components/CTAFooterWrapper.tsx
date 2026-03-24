@@ -33,7 +33,7 @@ export function CTAFooterWrapper() {
             Ready to Outpace <br /> Your Pipeline Targets?
           </h2>
           <p className="text-hero-sub text-lg max-w-2xl mx-auto opacity-80 mb-12">
-            Join 2,400+ teams already accelerating revenue with APEX. No credit
+            Join 2,400+ teams already accelerating revenue with Alpha Finance Solutions. No credit
             card required.
           </p>
           <div className="flex flex-col sm:flex-row gap-6">
@@ -54,7 +54,7 @@ export function CTAFooterWrapper() {
                   <Crosshair className="w-4 h-4 text-foreground" />
                 </div>
                 <span className="text-xl font-semibold tracking-tight">
-                  APEX
+                  Alpha Finance Solutions
                 </span>
               </div>
               <p className="text-muted-foreground text-sm max-w-xs leading-relaxed">
@@ -115,7 +115,7 @@ export function CTAFooterWrapper() {
           {/* Bottom Bar */}
           <div className="border-t border-border/30 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-muted-foreground text-sm">
-              © 2026 APEX Inc. All rights reserved.
+              © 2026 Alpha Finance Solutions Inc. All rights reserved.
             </p>
             <div className="flex items-center gap-6 text-sm text-muted-foreground">
               <button onClick={() => openModal('comingSoon', 'Privacy Policy coming soon.')} className="hover:text-foreground transition-colors">
